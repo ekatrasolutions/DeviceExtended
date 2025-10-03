@@ -1,0 +1,2 @@
+# DeviceExtended
+Device Information Plugin
